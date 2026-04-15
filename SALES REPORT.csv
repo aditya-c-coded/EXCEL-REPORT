@@ -1,0 +1,22 @@
+Date,Invoice No,Product Name,Category,Quantity,Unit Price,Revenue,Customer Name,Payment Mode,City,sale high or low
+01-01-2026,INV001,Laptop,Electronics,2,52000,104000,Rahul Sharma,UPI,Delhi,High
+02-01-2026,INV002,Mobile,Electronics,3,18000,54000,Aman Verma,Cash,Mumbai,High
+03-01-2026,INV003,Shirt,Clothing,5,1200,6000,Rohit Singh,Online,Patna,Low
+04-01-2026,INV004,Shoes,Footwear,4,2600,10400,Ankit Kumar,UPI,Ranchi,High
+05-01-2026,INV005,Watch,Accessories,2,3500,7000,Sneha Gupta,Cash,Kolkata,Low
+06-01-2026,INV006,Headphones,Electronics,4,1800,7200,Neha Sharma,Online,Delhi,Low
+07-01-2026,INV007,Jeans,Clothing,3,2000,6000,Ravi Kumar,UPI,Patna,Low
+08-01-2026,INV008,Tablet,Electronics,2,28000,56000,Ashish Singh,Cash,Mumbai,High
+09-01-2026,INV009,Sandals,Footwear,5,1100,5500,Pooja Verma,Online,Ranchi,Low
+10-01-2026,INV010,Bag,Accessories,3,2400,7200,Simran Kaur,UPI,Delhi,Low
+11-01-2026,INV011,TV,Electronics,1,48000,48000,Arjun Mehta,Online,Chandigarh,High
+12-01-2026,INV012,T-Shirt,Clothing,6,700,4200,Karan Patel,Cash,Ahmedabad,Low
+13-01-2026,INV013,Sneakers,Footwear,3,3200,9600,Ritesh Yadav,UPI,Lucknow,Low
+14-01-2026,INV014,Sunglasses,Accessories,4,1400,5600,Meena Kumari,Online,Jaipur,Low
+15-01-2026,INV015,Keyboard,Electronics,2,2200,4400,Deepak Singh,Cash,Delhi,Low
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,total price,168100,,,,,
+,,,,,,,,,,
+,,,,average sales,11206.66667,,,,,
